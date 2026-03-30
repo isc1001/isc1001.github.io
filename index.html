@@ -1,0 +1,306 @@
+<html>
+ <head>
+    <title>Avaliaçao de fimes</title>
+    <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<header>
+ <header id="main-header">
+    <div class="container">
+      <div class="logo-area">
+        <img src="pngtree-clapperboard-isolated-on-transparent-background-png-image_16759618.webp" alt="Logo" id="logo">
+        <h2>CineNota </h2>
+      </div>
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#Oquesomos">Quem somos</a></li>
+        <li><a href="#" onclick="abrirFormulario()">Cadastre-se</a></li>
+
+
+        </ul>
+     </header>     
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const track = document.querySelector('.carousel-track');
+  const nextBtn = document.querySelector('.next');
+  const prevBtn = document.querySelector('.prev');
+  const cards = document.querySelectorAll('.review-card');
+
+  if (!track || !nextBtn || !prevBtn || cards.length === 0) {
+    console.log("ERRO: elementos não encontrados");
+    return;
+  }
+
+  let index = 0;
+
+  function getCardWidth() {
+    return cards[0].offsetWidth + 30;
+  }
+
+  nextBtn.addEventListener('click', () => {
+    if (index < cards.length - 1) {
+      index++;
+      track.style.transform = `translateX(-${index * getCardWidth()}px)`;
+    }
+  });
+
+  prevBtn.addEventListener('click', () => {
+    if (index > 0) {
+      index--;
+      track.style.transform = `translateX(-${index * getCardWidth()}px)`;
+    }
+  });
+
+});
+</script>
+
+
+
+
+
+
+
+
+ 
+<body>
+<section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>CineNota: sua opinião importa </h1>
+      <p>Descubra,avalie e compartilhe os melhores filmes e series,transforme sua experiência em notas e ajude outros a escolher o que vale a pena</p>
+    </div>
+  </section>
+
+<section class="cinema-section" id="Oquesomos">
+
+  <div class="luz"></div>
+  <div class="particulas"></div>
+
+  <div class="tela animar">
+    <div class="conteudo">
+      <h2> Quem Somos</h2>
+
+      <p>
+        O <strong>CineNota</strong> nasceu com o objetivo de transformar a forma como as pessoas escolhem o que assistir.
+      </p>
+
+      <p>
+        Nossa plataforma permite que usuários avaliem conteúdos, compartilhem suas opiniões e descubram novas recomendações com base em experiências reais.
+      </p>
+
+      <p>
+        Aqui, cada nota importa. Cada opinião faz diferença.
+      </p>
+    </div>
+  </div>
+
+  <div class="cadeiras animar"></div>
+
+</section>
+
+<section>
+
+
+
+  
+</section>
+
+
+
+
+
+
+</BOdy>
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+function abrirFormulario() {
+ document.getElementById("form-popup").style.display = "flex";
+}
+
+function fecharFormulario() {
+ document.getElementById("form-popup").style.display = "none";
+}
+
+if (window.location.search.includes("enviado=true")) {
+    alert("Formulário enviado com sucesso! ✔️");
+}
+</script>
+
+<div id="form-popup" class="popup">
+ <div class="popup-content">
+
+   <span class="fechar" onclick="fecharFormulario()">&times;</span>
+
+   <h2>Se cadastre</h2>
+
+   <form action="" 
+   target="_blank"
+   method="POST">
+
+     <input type="hidden" name="_captcha" value="false">
+
+     <input type="hidden" name="_next" value="https://isc1001.github.io/?enviado=true">
+
+     <label for="nome">Nome:</label>
+     <input type="text" id="nome" name="nome" required>
+
+      <label>Email:</label>
+    <input 
+        type="email" 
+        name="email"
+        placeholder="exemplo@email.com"
+        required>
+
+<label>Senha:</label>
+    <input 
+        type="password" 
+        name="senha"
+        placeholder="Mínimo 6 caracteres"
+        required
+        minlength="6">     
+
+     <label>Telefone:</label>
+    <input 
+        type="tel"
+        name="telefone"
+        placeholder="(99) 99999-9999"
+        pattern="\(\d{2}\)\s\d{5}-\d{4}"
+        required
+        title="Formato: (99) 99999-9999">
+
+<label>Idade:</label>
+    <input 
+        type="number"
+        name="idade"
+        min="18"
+        max="120"
+        required>
+
+<label>Sexo:</label>
+    <input type="radio" name="sexo" value="M" required> Masculino
+    <input type="radio" name="sexo" value="F"> Feminino
+ 
+<br>
+     <label>Mensagem:</label>
+    <textarea 
+        name="mensagem"
+        placeholder="Digite sua mensagem"
+        maxlength="300"
+        required></textarea>
+
+
+     <button class="botao-enviar" type="submit">Enviar</button>
+   </form>
+
+ </div>
+</div>
+
+
+<section class="reviews-section">
+  <h2 class="reviews-title">Opiniões da Comunidade 🎬</h2>
+
+  <div class="carousel">
+
+    <div class="carousel-track">
+
+      <div class="review-card">
+        <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+        <h3>Interestelar</h3>
+        <p>"Uma obra-prima que mistura ciência e emoção. Simplesmente incrível."</p>
+        <span>⭐ 9.5/10</span>
+      </div>
+
+      <div class="review-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSymc4W-RZ84pt3SsuVYjMDuWUqLZSHzJp9f1JYLirBaUUl_mqepFnWNnA3iSofWlmWRxqthWlQ4e994AK2lVnlZs510_8pEm-eRHB4ANBoEg&s=10">
+        <h3>Clube da Luta</h3>
+        <p>"Um filme que te faz pensar diferente sobre a vida e o sistema."</p>
+        <span>⭐ 9.0/10</span>
+      </div>
+
+      <div class="review-card">
+        <img src="https://image.tmdb.org/t/p/w500/6ELJEzQJ3Y45HczvreC3dg0GV5R.jpg">
+        <h3>Batman: O Cavaleiro das Trevas</h3>
+        <p>"O melhor filme de herói já feito. O Coringa é surreal."</p>
+        <span>⭐ 9.7/10</span>
+      </div>
+
+      <div class="review-card">
+        <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg">
+        <h3>Vingadores: Ultimato</h3>
+        <p>"Um final épico para uma saga lendária."</p>
+        <span>⭐ 9.2/10</span>
+      </div>
+
+      <div class="review-card">
+        <img src="https://br.web.img3.acsta.net/c_310_420/pictures/19/04/03/18/23/2539612.jpg">
+        <h3>Coringa</h3>
+        <p>"Pesado, profundo e extremamente impactante."</p>
+        <span>⭐ 9.3/10</span>
+      </div>
+
+    </div>
+
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<footer class="footer-bb">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4>Portal de opinioes de filmes</h4>
+      <p>Promovendo o conhecimento e a diversidade </p>
+    </div>
+
+    
+
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="https://www.adorocinema.com/filmes/criticas-filmes/">Mais opinioes</a></li>
+        <li><a href="https://cinemarden.com.br/">criticos de verdade</a></li>
+      </ul>
+    </div>
+
+    
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Portal de opinioes de filmes — Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</html> 
+
+
+
+
+
+
+</html>
